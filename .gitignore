@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Data files (do NOT commit)
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
